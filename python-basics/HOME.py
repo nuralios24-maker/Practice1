@@ -1,4 +1,4 @@
 print("Hello world")
-print("good aftenoon")
+print("good afternoon")
 print("good evening")
-print("good nait")
+print("good night")
